@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+.vs/
+
+# Environment and secrets
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+
+# Migrations (optional — some teams commit these, some don't)
+# Migrations/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
